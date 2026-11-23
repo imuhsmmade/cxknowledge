@@ -1,7 +1,91 @@
 /* المستجدات المحررة — CX Knowledge. حقول _en للنسخة الإنجليزية. c = رمز الدولة ISO أو WW للعالمي */
 window.CXK_NEWS={
- "updated": "2026-11-11T19:45:39+03:00",
+ "updated": "2026-11-23T19:45:52+03:00",
  "items": [
+  {
+   "id": "uae-mira-ai-government-assistant-2026-11",
+   "type": "news",
+   "region": "gulf",
+   "c": "AE",
+   "date": "2026-11-23",
+   "topic": "الخدمات الحكومية والذكاء الاصطناعي",
+   "title": "الإمارات تعتمد شكلاً جديداً لخدماتها الحكومية عبر المساعد الذكي «ميرة»",
+   "title_en": "UAE adopts a new model for government services through the AI assistant \"Mira\"",
+   "summary": "اعتمد الشيخ محمد بن راشد آل مكتوم الشكل الجديد لخدمات حكومة الإمارات بحضور نحو 1000 مسؤول في الحكومة الاتحادية، ويقوم على واجهة موحدة في صورة مساعد شخصي يعمل بالذكاء الاصطناعي (AI) باسم «ميرة». ويتلقى المساعد طلب المتعامل بلغة المحادثة وينفّذ المعاملة نيابةً عنه، على أن يبدأ التطبيق الفعلي اعتباراً من مارس 2027.",
+   "summary_en": "Sheikh Mohammed bin Rashid approved a new model for UAE federal government services before about 1,000 federal officials, built around a single AI-powered personal assistant called \"Mira\". Customers will request services in plain conversational language and the assistant will complete the transaction for them, with rollout starting in March 2027.",
+   "stat": {
+    "v": "مارس 2027",
+    "l": "موعد بدء التطبيق",
+    "v_en": "March 2027",
+    "l_en": "rollout start"
+   },
+   "source": "مباشر",
+   "url": "https://www.mubasher.info/news/21588899/%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D9%86-%D8%B1%D8%A7%D8%B4%D8%AF-%D9%8A%D8%B9%D8%AA%D9%85%D8%AF-%D8%A7%D9%84%D8%B4%D9%83%D9%84-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA",
+   "lang": "ar"
+  },
+  {
+   "id": "un-egov-survey-2026-korea-first",
+   "type": "index",
+   "region": "global",
+   "c": "KR",
+   "date": "2026-11-20",
+   "topic": "الحكومة الرقمية",
+   "title": "مسح الأمم المتحدة للحكومة الإلكترونية 2026: كوريا الجنوبية أولاً والسعودية رابعةً والإمارات خامسةً",
+   "title_en": "UN E-Government Survey 2026: South Korea first, Saudi Arabia fourth and UAE fifth",
+   "summary": "أصدرت الأمم المتحدة مسح الحكومة الإلكترونية 2026 بعنوان «من الحكومة الرقمية إلى الحكومة الوكيلة»، فتصدّرت كوريا الجنوبية مؤشر تنمية الحكومة الإلكترونية (EGDI) بدرجة 0.9794 لأول مرة منذ 2014، تلتها الدنمارك (0.9777) وسنغافورة (0.9722). وجاءت السعودية رابعةً بدرجة 0.9721 والإمارات خامسةً بدرجة 0.9711 من بين 194 دولة، فيما ارتفع المتوسط العالمي من 0.6382 في 2024 إلى 0.6675.",
+   "summary_en": "The UN released its 2026 E-Government Survey, titled \"From Digital Government to Agentic Government\". South Korea topped the E-Government Development Index (EGDI) with 0.9794, its first lead since 2014, ahead of Denmark (0.9777) and Singapore (0.9722). Saudi Arabia ranked fourth (0.9721) and the UAE fifth (0.9711) among 194 countries, while the global average rose from 0.6382 in 2024 to 0.6675.",
+   "stat": {
+    "v": "0.9794",
+    "l": "درجة كوريا الجنوبية في المؤشر",
+    "v_en": "0.9794",
+    "l_en": "South Korea's EGDI score"
+   },
+   "source": "The Korea Times",
+   "url": "https://www.koreatimes.co.kr/southkorea/politics/20261120/s-korea-returns-to-no-1-in-un-e-government-survey-after-12-years",
+   "lang": "en"
+  },
+  {
+   "id": "liveops-ai-empowered-customer-2026",
+   "type": "study",
+   "region": "global",
+   "c": "US",
+   "date": "2026-11-18",
+   "topic": "العميل المستعين بالذكاء الاصطناعي",
+   "title": "Liveops: 60% من مستخدمي الذكاء الاصطناعي يدخلون محادثة خدمة العملاء أكثر استعداداً",
+   "title_en": "Liveops: 60% of AI users feel better prepared for customer service interactions",
+   "summary": "استطلعت شركة لايف أوبس (Liveops) في أكتوبر 2026 آراء 750 بالغاً أمريكياً من مستخدمي الذكاء الاصطناعي، فأفاد 60% منهم بأنهم يصبحون أكثر استعداداً عند استخدام أداة ذكاء اصطناعي خاصة بهم قبل التواصل مع الشركة. وذكر 72% أنهم حلّوا مشكلة دون التواصل مع الشركة إطلاقاً، وقال 84% إنهم اضطروا إلى تكرار معلومات سبق أن قدّموها لروبوت المحادثة.",
+   "summary_en": "Liveops surveyed 750 US adults who use AI in October 2026. 60% said they feel better prepared when they use their own AI tool before contacting a company, 72% had solved a problem without contacting the company at all, and 84% had to repeat information already given to a company chatbot.",
+   "stat": {
+    "v": "72%",
+    "l": "حلّوا مشكلتهم دون التواصل مع الشركة",
+    "v_en": "72%",
+    "l_en": "solved an issue without contacting the company"
+   },
+   "source": "Liveops via GlobeNewswire",
+   "url": "https://www.globenewswire.com/news-release/2026/11/18/3405801/0/en/60-of-ai-users-feel-more-prepared-for-customer-service-new-liveops-report-finds.html",
+   "lang": "en"
+  },
+  {
+   "id": "zendesk-cx-trends-2027",
+   "type": "study",
+   "region": "global",
+   "c": "WW",
+   "date": "2026-11-17",
+   "topic": "وكلاء الذكاء الاصطناعي",
+   "title": "زندسك: 74% من قادة الأعمال يتوقعون أن يفوق عدد وكلاء الذكاء الاصطناعي الموظفين خلال عامين",
+   "title_en": "Zendesk: 74% of business leaders expect AI agents to outnumber human agents within two years",
+   "summary": "أصدرت زندسك (Zendesk) تقرير اتجاهات تجربة العملاء 2027 (CX Trends 2027) المبني على استطلاعين في يوليو وأغسطس 2026 شملا أكثر من 3,100 مستهلك وأكثر من 4,400 من ممثلي الشركات. وتوقّع 74% من قادة الأعمال أن يفوق عدد وكلاء الذكاء الاصطناعي لديهم عدد الموظفين خلال عامين، بينما يريد 88% من المستهلكين وجود موظف بشري متاح عند الحاجة.",
+   "summary_en": "Zendesk published its CX Trends 2027 report, based on two July–August 2026 surveys of more than 3,100 consumers and more than 4,400 business respondents. 74% of business leaders expect the AI agents they run to outnumber human agents within two years, while 88% of consumers want a human available when needed.",
+   "stat": {
+    "v": "88%",
+    "l": "من المستهلكين يريدون موظفاً بشرياً متاحاً",
+    "v_en": "88%",
+    "l_en": "of consumers want a human available"
+   },
+   "source": "Zendesk via Business Wire",
+   "url": "https://finance.yahoo.com/technology/ai/articles/ai-reshaping-74-business-leaders-160000129.html",
+   "lang": "en"
+  },
   {
    "id": "gartner-agent-headcount-ai-2026-11",
    "type": "study",
@@ -1107,66 +1191,6 @@ window.CXK_NEWS={
    "lang": "en",
    "title_en": "Trust in Australian public services rises to 62%",
    "summary_en": "Trust rose 4 points from 2024, according to the Public Service Commission. Trust in digital platforms reached 73%, ease of access 79% and staff helpfulness 75%."
-  },
-  {
-   "id": "germany-egov-monitor-2025",
-   "type": "study",
-   "region": "global",
-   "c": "DE",
-   "date": "2025-09-24",
-   "topic": "الثقة",
-   "title": "eGovernment MONITOR 2025: الثقة بالدولة في ألمانيا تتراجع إلى 33%",
-   "summary": "يرضى 55% من المشاركين عن الإدارة العامة و61% عن الخدمات الرقمية لبلدياتهم، ولا يرى سوى 16% أن الجهات الحكومية تعمل بكفاءة الشركات، بينما يعدّ 36% ضعف المعرفة بالخدمات الرقمية عائقاً.",
-   "stat": {
-    "v": "33%",
-    "l": "نسبة الثقة بالدولة",
-    "l_en": "trust in the state"
-   },
-   "source": "DGB",
-   "url": "https://www.dgb.de/aktuelles/news/egovernment-monitor-2025-buergerinnen-wenden-sich-vom-staat-weiter-ab/",
-   "lang": "en",
-   "title_en": "eGovernment MONITOR 2025: trust in the German state falls to 33%",
-   "summary_en": "55% are satisfied with public administration and 61% with their municipality's digital services. Only 16% think authorities are as efficient as companies, and 36% cite low awareness of digital services as a barrier."
-  },
-  {
-   "id": "kuwait-sahel-4y",
-   "type": "news",
-   "region": "gulf",
-   "c": "KW",
-   "date": "2025-09-15",
-   "topic": "الحكومة الرقمية",
-   "title": "تطبيق «سهل» الكويتي: 111 مليون معاملة و2.9 مليون مستخدم في أربع سنوات",
-   "summary": "انطلق تطبيق سهل (Sahel) في 2021 بـ123 خدمة، ويقدّم اليوم أكثر من 460 خدمة من عشرات الجهات، وقد سجّل أكثر من 32 مليون معاملة خلال 2025 حتى سبتمبر.",
-   "stat": {
-    "v": "111M",
-    "l": "معاملة منذ الإطلاق",
-    "l_en": "transactions since launch"
-   },
-   "source": "Kuwait Times",
-   "url": "https://kuwaittimes.com/article/33215/kuwait/other-news/sahel-hits-111m-transactions-29m-users-in-4-years/amp",
-   "lang": "en",
-   "title_en": "Kuwait's Sahel app: 111 million transactions and 2.9 million users in four years",
-   "summary_en": "Launched in 2021 with 123 services, the app now offers more than 460 from dozens of agencies, with over 32 million transactions in 2025 up to September."
-  },
-  {
-   "id": "us-america-by-design",
-   "type": "news",
-   "region": "global",
-   "c": "US",
-   "date": "2025-08-21",
-   "topic": "التصميم",
-   "title": "أمر تنفيذي أمريكي ينشئ الاستوديو الوطني للتصميم لإصلاح 26 ألف موقع فيدرالي",
-   "summary": "يُلزم الأمر، الذي أنشأ الاستوديو الوطني للتصميم (National Design Studio)، الجهاتِ الفيدرالية بالعمل مع كبير مسؤولي التصميم (Chief Design Officer) على تحسين قابلية الاستخدام وإمكانية الوصول، وتحديث نظام التصميم الفيدرالي، وتقديم نتائج أولية بحلول 4 يوليو 2026. وكانت 45% من المواقع الفيدرالية غير ملائمة للأجهزة المحمولة.",
-   "stat": {
-    "v": "6%",
-    "l": "من المواقع أداؤها جيد على الجوال",
-    "l_en": "of sites rated good on mobile"
-   },
-   "source": "MeriTalk",
-   "url": "https://meritalk.com/articles/federal-website-fixes-lined-up-by-america-by-design-order/",
-   "lang": "en",
-   "title_en": "US executive order creates a National Design Studio to fix 26,000 federal websites",
-   "summary_en": "Agencies must work with a Chief Design Officer on usability and accessibility, update the federal design system and show initial results by July 4, 2026. 45% of federal sites were not mobile-friendly."
   }
  ]
 };
