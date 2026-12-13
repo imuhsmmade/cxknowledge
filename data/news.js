@@ -1,7 +1,70 @@
 /* المستجدات المحررة — CX Knowledge. حقول _en للنسخة الإنجليزية. c = رمز الدولة ISO أو WW للعالمي */
 window.CXK_NEWS={
- "updated": "2026-11-23T19:45:52+03:00",
+ "updated": "2026-12-13T19:46:04+03:00",
  "items": [
+  {
+   "id": "acsi-ai-platforms-year-end-2026",
+   "type": "index",
+   "region": "global",
+   "c": "US",
+   "date": "2026-12-10",
+   "topic": "الذكاء الاصطناعي ورضا العملاء",
+   "title": "مؤشر ACSI: رضا الأمريكيين عن منصات الذكاء الاصطناعي يتراجع 3% إلى 71 نقطة",
+   "title_en": "ACSI: US satisfaction with AI platforms falls 3% to 71",
+   "summary": "أصدر المؤشر الأمريكي لرضا العملاء (ACSI) دراسة نهاية العام لمنصات الذكاء الاصطناعي، فانخفض الرضا 3% إلى 71 نقطة من 100 مقارنةً بـ73 في دراسة أبريل، وتراجعت دقة المخرجات إلى 72 نقطة. وأفاد 88% من المستخدمين بأنهم يشكّون في إجابات المساعد الذكي ولو أحياناً، وتصدّرت Perplexity وGoogle Gemini بـ73 نقطة لكل منهما، استناداً إلى 7104 استبيانات.",
+   "summary_en": "The American Customer Satisfaction Index (ACSI) year-end study of AI platforms shows satisfaction down 3% to 71 out of 100, from 73 in April, with output accuracy slipping to 72. 88% of users say they second-guess their AI's answers at least some of the time; Perplexity and Google Gemini tie for the lead at 73. The study is based on 7,104 completed surveys.",
+   "stat": {
+    "v": "71",
+    "l": "درجة رضا منصات الذكاء الاصطناعي من 100",
+    "v_en": "71",
+    "l_en": "AI platform satisfaction score out of 100"
+   },
+   "source": "ACSI",
+   "url": "https://theacsi.com/research/press-releases/2026/12/10/press-release-satisfaction-with-ai-platforms-falls-driven-by-lower-confidence-in-information-accuracy/",
+   "lang": "en"
+  },
+  {
+   "id": "ofcom-parcel-consumer-protections-review-2026-12",
+   "type": "news",
+   "region": "global",
+   "c": "GB",
+   "date": "2026-12-08",
+   "topic": "حماية المستهلك والتوصيل",
+   "title": "أوفكوم تبدأ مراجعة رسمية لحماية عملاء توصيل الطرود في بريطانيا",
+   "title_en": "Ofcom opens a formal review of consumer protections for UK parcel deliveries",
+   "summary": "أطلقت هيئة الاتصالات البريطانية (Ofcom) مراجعة رسمية لقواعد حماية عملاء الطرود تشمل معايير التسليم ومعالجة الشكاوى والمعاملة العادلة لذوي الإعاقة. ووجدت الهيئة أن 76% من ذوي الإعاقة أو الحالات المقيِّدة يواجهون صعوبات في التسليم مقابل 68% لغيرهم، وتعتزم طرح أي تعديلات للتشاور بحلول صيف 2027 وإنهاء المراجعة بنهاية العام نفسه.",
+   "summary_en": "UK regulator Ofcom has launched a formal review of parcel consumer protections covering delivery standards, complaints handling and fair treatment of disabled customers. It found 76% of disabled people and those with limiting conditions face delivery difficulties, against 68% of others. Ofcom plans to consult on any rule changes by summer 2027 and conclude the review by the end of 2027.",
+   "stat": {
+    "v": "76%",
+    "l": "من ذوي الإعاقة يواجهون صعوبات في التسليم",
+    "v_en": "76%",
+    "l_en": "of disabled customers face delivery difficulties"
+   },
+   "source": "Ofcom",
+   "url": "https://www.ofcom.org.uk/post/market-performance/ofcom-reviews-consumer-protections-for-parcel-deliveries",
+   "lang": "en"
+  },
+  {
+   "id": "hp-sage-ai-agent-3-million-conversations",
+   "type": "news",
+   "region": "global",
+   "c": "US",
+   "date": "2026-12-08",
+   "topic": "وكلاء الذكاء الاصطناعي في الدعم",
+   "title": "وكيل HP الذكي «Sage» يقترب من 3 ملايين محادثة دعم بـ12 لغة",
+   "title_en": "HP's AI agent Sage nears 3 million support conversations in 12 languages",
+   "summary": "أجرى وكيل الذكاء الاصطناعي (AI agent) «Sage» الذي طوّرته HP مع شركة Sierra قرابة 3 ملايين محادثة دعم بـ12 لغة منذ إطلاقه منتصف 2025. ويعمل الوكيل على مدار الساعة عبر الصوت والمحادثة النصية، ويكيّف شرحه بحسب مستوى العميل التقني، ويحيل الحالات المعقدة إلى الخبراء مع سجل المحادثة كاملاً.",
+   "summary_en": "HP's Sage, an AI agent built with Sierra, has handled nearly 3 million support conversations in 12 languages since launching in mid-2025. It runs around the clock over voice and chat, adapts explanations to each customer's technical level, and hands complex cases to human experts with the full conversation history.",
+   "stat": {
+    "v": "3M",
+    "l": "محادثة دعم تقريباً",
+    "v_en": "~3M",
+    "l_en": "support conversations"
+   },
+   "source": "CX Today",
+   "url": "https://cxtoday.com/in-brief/hp-s-ai-agent-sage-nears-3-million-support-conversations",
+   "lang": "en"
+  },
   {
    "id": "uae-mira-ai-government-assistant-2026-11",
    "type": "news",
@@ -1131,66 +1194,6 @@ window.CXK_NEWS={
    "lang": "en",
    "title_en": "95% of Finns know Suomi.fi and 74% have used it",
    "summary_en": "Awareness rose from 67% in 2019. 77% are satisfied with the register service and 75% with e-Authorizations."
-  },
-  {
-   "id": "zendesk-trends-2026",
-   "type": "study",
-   "region": "global",
-   "date": "2025-11-18",
-   "topic": "مراكز الاتصال",
-   "title": "تقرير زندسك لاتجاهات 2026: العملاء يريدون خدمة تتذكر محادثاتهم السابقة",
-   "summary": "شمل تقرير اتجاهات تجربة العميل (CX Trends) الصادر عن زندسك (Zendesk) أكثر من 11 ألف مستهلك وقيادي في 22 دولة. ويريد 81% من المستهلكين أن يستأنف الموظف من حيث انتهت المحادثة السابقة، ويتوقع 95% تفسيراً واضحاً لقرارات الذكاء الاصطناعي، فيما يرى 85% من قادة تجربة العميل أن العملاء سيغادرون إن لم تُحل مشكلاتهم من التواصل الأول.",
-   "stat": {
-    "v": "95%",
-    "l": "يتوقعون تفسيراً لقرارات الذكاء الاصطناعي",
-    "l_en": "expect explanations for AI decisions"
-   },
-   "source": "Zendesk",
-   "url": "https://www.zendesk.tw/newsroom/articles/ai-ushers-in-era-of-contextual-intelligence-redefining-customer-experience-in-2026/",
-   "lang": "en",
-   "c": "WW",
-   "title_en": "Zendesk CX Trends 2026: customers want service that remembers past conversations",
-   "summary_en": "The report covered more than 11,000 consumers and leaders in 22 countries. 81% want agents to pick up where the last conversation ended, 95% expect explanations for AI decisions, and 85% of CX leaders say customers will leave if issues are not solved on first contact."
-  },
-  {
-   "id": "turkey-edevlet-2025",
-   "type": "news",
-   "region": "global",
-   "c": "TR",
-   "date": "2025-11-06",
-   "topic": "الحكومة الرقمية",
-   "title": "بوابة e-Devlet التركية تبلغ 68.2 مليون مستخدم وتستهدف 70 مليوناً في 2026",
-   "summary": "تقدّم البوابة 8,665 خدمة من 1,104 جهات، و5,378 خدمة عبر الجوال، ويستخدمها 76.1% من السكان بحسب هيئة الإحصاء التركية (TÜİK).",
-   "stat": {
-    "v": "68.2M",
-    "l": "مستخدم مسجّل",
-    "l_en": "registered users"
-   },
-   "source": "TRT Haber",
-   "url": "https://www.trthaber.com/haber/ekonomi/e-devlette-kullanici-sayisinin-2026da-70-milyona-ulasmasi-hedefleniyor-925089.html",
-   "lang": "en",
-   "title_en": "Türkiye's e-Devlet reaches 68.2 million users, targeting 70 million in 2026",
-   "summary_en": "The portal offers 8,665 services from 1,104 institutions and 5,378 mobile services, used by 76.1% of the population according to TÜİK."
-  },
-  {
-   "id": "australia-trust-2025",
-   "type": "index",
-   "region": "global",
-   "c": "AU",
-   "date": "2025-10",
-   "topic": "الثقة",
-   "title": "الثقة بالخدمات العامة في أستراليا ترتفع إلى 62%",
-   "summary": "ارتفعت الثقة 4 نقاط مقارنة بعام 2024، بحسب مفوضية الخدمة العامة (Public Service Commission). وبلغت الثقة بالمنصات الرقمية 73%، وسهولة الوصول 79%، ومساعدة الموظفين 75%.",
-   "stat": {
-    "v": "62%",
-    "l": "نسبة الثقة بالخدمات الفيدرالية",
-    "l_en": "trust in federal services"
-   },
-   "source": "وزارة التوظيف الأسترالية",
-   "url": "https://ministers.dewr.gov.au/gallagher/medicare-and-pbs-among-australias-most-trusted-latest-data-shows-trust-australian-public",
-   "lang": "en",
-   "title_en": "Trust in Australian public services rises to 62%",
-   "summary_en": "Trust rose 4 points from 2024, according to the Public Service Commission. Trust in digital platforms reached 73%, ease of access 79% and staff helpfulness 75%."
   }
  ]
 };
