@@ -1,7 +1,70 @@
 /* المستجدات المحررة — CX Knowledge. حقول _en للنسخة الإنجليزية. c = رمز الدولة ISO أو WW للعالمي */
 window.CXK_NEWS={
- "updated": "2026-12-13T19:46:04+03:00",
+ "updated": "2026-12-19T07:45:20+03:00",
  "items": [
+  {
+   "id": "acsi-best-of-2026",
+   "type": "index",
+   "region": "global",
+   "c": "US",
+   "date": "2026-12-17",
+   "topic": "تصنيف العلامات التجارية",
+   "title": "قائمة «أفضل ACSI لعام 2026»: Trader Joe's تتصدر رضا العملاء الأمريكيين بـ86 نقطة",
+   "title_en": "Best of ACSI 2026: Trader Joe's leads US customer satisfaction with 86",
+   "summary": "أصدر المؤشر الأمريكي لرضا العملاء (ACSI) قائمته السنوية لأعلى العلامات التجارية رضاً في الولايات المتحدة، فتصدّرتها سلسلة متاجر Trader Joe's بـ86 نقطة من 100. وتلتها Consumer Cellular وJersey Mike's وPublix بـ84 نقطة لكل منها، ثم Chick-fil-A وH-E-B وSam's Club وToyota بـ83 نقطة.",
+   "summary_en": "The American Customer Satisfaction Index (ACSI) published its annual list of the highest-rated US brands, led by grocer Trader Joe's at 86 out of 100. Consumer Cellular, Jersey Mike's and Publix tied next at 84, followed by Chick-fil-A, H-E-B, Sam's Club and Toyota at 83.",
+   "stat": {
+    "v": "86",
+    "l": "نقطة لـTrader Joe's من 100",
+    "v_en": "86",
+    "l_en": "Trader Joe's score out of 100"
+   },
+   "source": "ACSI",
+   "url": "https://theacsi.com/research/press-releases/2026/12/17/press-release-acsi-best-of-2026/",
+   "lang": "en"
+  },
+  {
+   "id": "jdpower-electric-utility-2026",
+   "type": "study",
+   "region": "global",
+   "c": "US",
+   "date": "2026-12-16",
+   "topic": "خدمات المرافق",
+   "title": "J.D. Power: رضا عملاء الكهرباء السكنيين ثابت عند 499 نقطة مع فواتير قياسية بلغت 216 دولاراً",
+   "title_en": "J.D. Power: US residential electric satisfaction flat at 499 as bills hit a record $216",
+   "summary": "أظهرت دراسة J.D. Power لرضا عملاء الكهرباء السكنيين في الولايات المتحدة لعام 2026 أن الرضا العام بقي عند 499 نقطة من 1000 دون تغيير عن 2025، لكنه تراجع 24 نقطة بين الربعين الأول والرابع. وارتفع متوسط الفاتورة الشهرية إلى 216 دولاراً في الربع الرابع مقابل 206 قبل عام، وبلغ مؤشر الثقة 613 نقطة لدى العملاء الذين أرشدتهم شركتهم إلى خفض فاتورتهم مقابل 512 للمتوسط العام، استناداً إلى 133,667 استبياناً.",
+   "summary_en": "J.D. Power's 2026 US Electric Utility Residential Customer Satisfaction Study puts overall satisfaction at 499 on a 1,000-point scale, unchanged from 2025, though it fell 24 points from Q1 to Q4. The average monthly bill rose to a record $216 in Q4 from $206 a year earlier. Customers whose utility showed them how to cut their bill gave a trust score of 613, against 512 overall, based on 133,667 surveys.",
+   "stat": {
+    "v": "216$",
+    "l": "متوسط فاتورة الكهرباء الشهرية في الربع الرابع",
+    "v_en": "$216",
+    "l_en": "average monthly electric bill in Q4"
+   },
+   "source": "J.D. Power",
+   "url": "https://www.businesswire.com/news/home/20261216561548/en/Residential-Electric-Utility-Customer-Satisfaction-Strained-by-Record-High-Bills-Difficulty-Doing-Business",
+   "lang": "en"
+  },
+  {
+   "id": "gartner-personal-ai-service-2028",
+   "type": "study",
+   "region": "global",
+   "c": "WW",
+   "date": "2026-12-14",
+   "topic": "الذكاء الاصطناعي ورضا العملاء",
+   "title": "Gartner: ربع العملاء سيستخدمون مساعدين ذكيين شخصيين لفتح طلبات الخدمة بحلول 2028",
+   "title_en": "Gartner: 25% of customers will use personal AI to initiate service issues by 2028",
+   "summary": "توقعت Gartner أن يستخدم 25% من العملاء بحلول 2028 مساعدات ذكاء اصطناعي شخصية (Personal AI) لملاحقة مشكلات خدمة كانوا يتخلّون عنها، إذ ترصد هذه الأدوات فرص الاسترداد والتعويض والاستثناءات وتفتح الطلبات وتصعّدها بجهد قليل من العميل. وحذّرت من أن ذلك سيكشف «دَين القرارات» (Decision Debt) الناتج عن سياسات متعارضة واستثناءات غير موثقة، ودعت قادة الخدمة إلى التحقق من تفويض هذه الأدوات وتحديد ما يُسمح لها به.",
+   "summary_en": "Gartner predicts that by 2028, 25% of customers will use personal AI to pursue service issues they would previously have dropped, with tools that spot refunds, credits, exceptions and appeals and then file and escalate requests with little customer effort. It warns this will expose 'decision debt' built from conflicting policies and undocumented exceptions, and urges service leaders to verify such agents' authority and define what they may do.",
+   "stat": {
+    "v": "25%",
+    "l": "من العملاء سيستخدمون ذكاءً اصطناعياً شخصياً للخدمة بحلول 2028",
+    "v_en": "25%",
+    "l_en": "of customers using personal AI for service by 2028"
+   },
+   "source": "Gartner",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-predicts-25-percent-of-customers-will-use-personal-ai-to-initiate-service-issues-by-2028",
+   "lang": "en"
+  },
   {
    "id": "acsi-ai-platforms-year-end-2026",
    "type": "index",
@@ -1134,66 +1197,6 @@ window.CXK_NEWS={
    "lang": "en",
    "title_en": "Morocco launches Idarati X.0, a single app for public services with a digital wallet",
    "summary_en": "The ministry signed eight agreements with public bodies to build the app in four phases over six months, with privacy and security by design."
-  },
-  {
-   "id": "gartner-rehire",
-   "type": "study",
-   "region": "global",
-   "date": "2026-02-03",
-   "topic": "القوى العاملة",
-   "title": "جارتنر: نصف الشركات التي سرّحت موظفي الخدمة بسبب الذكاء الاصطناعي ستعيد التوظيف بحلول 2027",
-   "summary": "لم يخفّض سوى 20% من قادة خدمة العملاء أعداد موظفيهم بسبب الذكاء الاصطناعي، فيما حافظ معظمهم على العدد نفسه مع خدمة عدد أكبر من العملاء. وترى جارتنر (Gartner) أن الذكاء الاصطناعي لم يبلغ بعد من النضج ما يمكّنه من الحلول محل خبرة الموظف وتعاطفه وحسن تقديره.",
-   "stat": {
-    "v": "50%",
-    "l": "ستعيد التوظيف بمسميات وظيفية مختلفة",
-    "l_en": "will rehire under different job titles"
-   },
-   "source": "Gartner",
-   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-02-03-gartner-predicts-half-of-companies-that-cut-customer-service-staff-due-to-ai-will-rehire-by-2027",
-   "lang": "en",
-   "c": "WW",
-   "title_en": "Gartner: half of companies that cut service staff due to AI will rehire by 2027",
-   "summary_en": "Only 20% of service leaders reduced headcount because of AI; most kept staff flat while serving more customers. Gartner says AI is not yet mature enough to replace agents' expertise, empathy and judgement."
-  },
-  {
-   "id": "brazil-govbr-2025",
-   "type": "news",
-   "region": "global",
-   "c": "BR",
-   "date": "2025-12-18",
-   "topic": "الهوية الرقمية",
-   "title": "منصة gov.br البرازيلية تبلغ 172 مليون مستخدم و77.8 مليون حساب ذهبي",
-   "summary": "تضم المنصة نحو 4,600 خدمة اتحادية و8,300 خدمة تابعة للولايات والبلديات. ونما عدد الحسابات الذهبية الموثّقة بالقياسات الحيوية بنسبة 142% منذ 2022.",
-   "stat": {
-    "v": "172M",
-    "l": "مستخدم مسجّل",
-    "l_en": "registered users"
-   },
-   "source": "Convergência Digital",
-   "url": "https://convergenciadigital.com.br/governo/gov-br-registra-778-milhoes-de-contas-ouro-com-biometria-cin-ou-certificado-digital/",
-   "lang": "en",
-   "title_en": "Brazil's gov.br reaches 172 million users and 77.8 million gold accounts",
-   "summary_en": "The platform offers about 4,600 federal services and 8,300 state and municipal services. Biometrically verified gold accounts grew 142% since 2022."
-  },
-  {
-   "id": "finland-suomifi-2025",
-   "type": "study",
-   "region": "global",
-   "c": "FI",
-   "date": "2025-12-10",
-   "topic": "الحكومة الرقمية",
-   "title": "95% من الفنلنديين يعرفون بوابة Suomi.fi و74% سبق أن استخدموها",
-   "summary": "ارتفعت نسبة المعرفة بالبوابة من 67% في 2019، فيما يرضى 77% عن خدمة السجل و75% عن التفويضات الإلكترونية (e-Authorizations).",
-   "stat": {
-    "v": "95%",
-    "l": "يعرفون بوابة Suomi.fi",
-    "l_en": "know Suomi.fi"
-   },
-   "source": "Suomi.fi",
-   "url": "https://www.suomi.fi/news/study-95-per-cent-of-finns-know-suomi-fi",
-   "lang": "en",
-   "title_en": "95% of Finns know Suomi.fi and 74% have used it",
-   "summary_en": "Awareness rose from 67% in 2019. 77% are satisfied with the register service and 75% with e-Authorizations."
   }
  ]
 };
